@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Eduardo Freitas - Psiquiatria</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="user-profile-card">
+    <!-- Navigation -->
+    <header class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo-link"><img src="assets/logo-horizontal-branco.png" alt="Eduardo Freitas Psiquiatra" class="nav-logo" /></a>
+
+        <nav class="nav-desktop">
+          <a href="#hero" class="nav-link">Início</a>
+          <a href="#sobre" class="nav-link">Sobre</a>
+          <a href="#areas" class="nav-link">Áreas de Atuação</a>
+          <a href="#atuacoes" class="nav-link">Atuações</a>
+          <a href="#consulta" class="nav-link">Consulta</a>
+          <a href="blog.html" class="nav-link">Blog</a>
+          <a href="#contato" class="nav-btn">Contato</a>
+        </nav>
+
+        <button class="nav-mobile-btn" id="mobileMenuBtn" aria-label="Abrir menu">
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero" class="mobile-menu-btn">Início</a>
+      <a href="#sobre" class="mobile-menu-btn">Sobre</a>
+      <a href="#areas" class="mobile-menu-btn">Áreas de Atuação</a>
+      <a href="#atuacoes" class="mobile-menu-btn">Atuações</a>
+      <a href="#consulta" class="mobile-menu-btn">Consulta</a>
+      <a href="blog.html" class="mobile-menu-btn">Blog</a>
+      <a href="#contato" class="mobile-menu-cta">Contato</a>
+    </div>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="hero">
+        <div class="hero-glow" id="heroGlow"></div>
+
+        <div class="hero-left">
+          <div class="badges">
+            <span class="badge">Psiquiatra</span>
+            <span class="badge ghost">CRM/PE 28.817</span>
+            <span class="badge ghost">RQE 17.660</span>
+          </div>
+
+          <h1 class="hero-title">Dr. Eduardo Freitas</h1>
+          <p class="hero-tagline">Psiquiatria além da medicação.</p>
+          <div class="hero-divider"></div>
+
+          <div class="hero-info-pills">
+            <div class="hero-info-item">
+              <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/54708aa8-03b6-47cc-8895-00946a237b48.svg" alt="" />
+              <span>Recife, PE</span>
+            </div>
+            <div class="hero-info-item">
+              <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/5eca5c76-700c-40f9-9cbd-455cd670dd4e.svg" alt="" />
+              <span>Atendimento Online</span>
+            </div>
+            <div class="hero-info-item">
+              <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/06acbea6-31bb-45ce-8788-71bfff5ddd71.svg" alt="" />
+              <span>Consultas Flexíveis</span>
+            </div>
+          </div>
+
+          <div class="hero-ctas">
+            <button class="btn-primary">
+              <span>Agendar Consulta</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn-secondary">Saiba Mais</button>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <figure class="hero-photo-wrap">
+            <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/647ee615-12bc-4c2f-8c84-be12c7eac201.png" alt="Dr. Eduardo Freitas" class="hero-photo" />
+          </figure>
+        </div>
+      </section>
+
+      <div class="scroll-cue">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+
+      <!-- About -->
+      <section class="section-surface about-section" id="sobre">
+        <div class="container" style="padding: 0 var(--layout-pad);">
+          <h2 class="section-title">Sobre mim</h2>
+
+          <div class="about-content">
+            <div class="about-text" id="aboutText">
+              <div class="about-text-inner" id="aboutTextInner">
+                <blockquote class="about-quote">
+                  <p>"Ninguem é inutil neste mundo se aliviou o fardo de alguém."</p>
+                  <footer>— Charles Dickens</footer>
+                </blockquote>
+
+                <p>Essa frase me acompanha desde o início da minha caminhada como psiquiatra. Ela me remete ao <strong>propósito diário que guia a minha profissão: aliviar sofrimento.</strong></p>
+              <p>Dia após dia tenho a oportunidade de aliviar o sofrimento de alguém, seja por meio de um tratamento ou por simplesmente acolher sua dor. Oferecendo escuta, cuidado e palavras que possam, de alguma forma, trazer conforto em um momento difícil.</p>
+              <p>Me ancoro na premissa de que todos nós já passamos ou iremos passar por momentos difíceis e que, cuidando, não só oferecemos alívio, mas também <strong>encontramos significado.</strong></p>
+              <hr />
+              <p>Na prática clínica, além de buscar o alívio do sofrimento, prezo pela <strong>qualidade de vida</strong> daqueles que confiam em mim a sua saúde.</p>
+              <p>Busco integrar aos conhecimentos diagnósticos e farmacológicos uma análise das cognições e comportamentos de cada indivíduo. Afinal, <strong>pequenos ajustes na rotina podem levar a grandes mudanças na nossa vida.</strong></p>
+              <p>Sou defensor da psiquiatria que analisa o paciente afundo. Entendendo o indivíduo como um todo e o contexto em que ele está inserido. Destrinchando suas cognições, suas emoções, seus comportamentos. <strong>Sou praticante de uma psiquiatria que vai além da medicação.</strong></p>
+              </div>
+              <div class="about-fade" id="aboutFade"></div>
+            </div>
+
+            <div class="about-actions">
+              <button class="expand-btn" id="expandBtn" type="button" aria-expanded="false" aria-controls="aboutTextInner">
+                <span id="expandBtnText">Ler mais</span>
+                <span class="chevron" aria-hidden="true">▼</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="formation-grid">
+            <div class="formation-card hover-card">
+              <div class="shared-card shared-card-inner formation-card-inner">
+                <div class="shared-icon-box size-52" style="border: 1px solid var(--border-subtle);">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/8f36e834-418c-4be0-9116-70bbe6000c8c.svg" alt="" style="width: 26px; height: 26px;" />
+                </div>
+                <div>
+                  <h3>Formação Acadêmica</h3>
+                  <p>Médico pela FPS/IMIP (PE)</p>
+                </div>
+              </div>
+            </div>
+            <div class="formation-card hover-card">
+              <div class="shared-card shared-card-inner formation-card-inner">
+                <div class="shared-icon-box size-52" style="border: 1px solid var(--border-subtle);">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/54493415-6177-4ddf-8bd4-115f43520e78.svg" alt="" style="width: 26px; height: 26px;" />
+                </div>
+                <div>
+                  <h3>Residência médica</h3>
+                  <p>Psiquiatra pelo IMIP/PE</p>
+                </div>
+              </div>
+            </div>
+            <div class="formation-card hover-card">
+              <div class="shared-card shared-card-inner formation-card-inner">
+                <div class="shared-icon-box size-52" style="border: 1px solid var(--border-subtle);">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/a745042a-5465-44e4-a202-1863622fbc87.svg" alt="" style="width: 26px; height: 26px;" />
+                </div>
+                <div>
+                  <h3>Especialização</h3>
+                  <p>Terapia Cognitivo Comportamental (TCC) pela PUC/RS</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Areas of Practice -->
+      <section class="section-pad" id="areas">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Áreas de Atuação</h2>
+            <p class="section-subtitle">Tratamento especializado e personalizado para diferentes condições de saúde mental</p>
+          </div>
+
+          <div class="practice-grid" id="practiceGrid">
+            <div class="practice-card featured hover-card">
+              <div>
+                <div class="shared-icon-box icon-box">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/a29d7aac-1007-4d16-98d8-a71483f55073.svg" alt="" />
+                </div>
+                <h3>Depressão</h3>
+                <p>Tratamento abrangente para episódios depressivos, com foco na recuperação do bem-estar e qualidade de vida.</p>
+              </div>
+              <div class="practice-tag">Saúde Mental</div>
+            </div>
+            <div class="practice-card horizontal hover-card">
+              <div class="shared-icon-box icon-box">
+                <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/f9fcc8e8-9534-4938-82f6-ec6534084371.svg" alt="" />
+              </div>
+              <div>
+                <h3>Ansiedade</h3>
+                <p>Manejo de transtornos ansiosos através de técnicas terapêuticas eficazes e medicação quando necessário.</p>
+              </div>
+            </div>
+            <div class="practice-card hover-card">
+              <div class="shared-icon-box icon-box">
+                <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/e78de565-ba61-490d-bbfe-da5bd13c4340.svg" alt="" />
+              </div>
+              <div>
+                <h3>Transtornos do Sono</h3>
+                <p>Avaliação e tratamento de distúrbios que afetam a qualidade do sono e o descanso reparador.</p>
+              </div>
+            </div>
+            <div class="practice-card accent hover-card">
+              <div class="shared-icon-box icon-box">
+                <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/44988851-a4e8-4ac6-8d33-3a3749026abc.svg" alt="" />
+              </div>
+              <div>
+                <h3>TDAH</h3>
+                <p>Diagnóstico e tratamento do Transtorno do Déficit de Atenção e Hiperatividade em crianças e adultos.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-wrapper" id="carousel">
+            <div class="carousel-track" id="carouselTrack">
+              <div class="carousel-slide">
+                <div class="icon-wrap">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/a29d7aac-1007-4d16-98d8-a71483f55073.svg" alt="" />
+                </div>
+                <div>
+                  <div class="carousel-meta">01 / 04</div>
+                  <h3>Depressão</h3>
+                  <p>Tratamento abrangente para episódios depressivos, com foco na recuperação do bem-estar e qualidade de vida.</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="icon-wrap">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/f9fcc8e8-9534-4938-82f6-ec6534084371.svg" alt="" />
+                </div>
+                <div>
+                  <div class="carousel-meta">02 / 04</div>
+                  <h3>Ansiedade</h3>
+                  <p>Manejo de transtornos ansiosos através de técnicas terapêuticas eficazes e medicação quando necessário.</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="icon-wrap">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/e78de565-ba61-490d-bbfe-da5bd13c4340.svg" alt="" />
+                </div>
+                <div>
+                  <div class="carousel-meta">03 / 04</div>
+                  <h3>Transtornos do Sono</h3>
+                  <p>Avaliação e tratamento de distúrbios que afetam a qualidade do sono e o descanso reparador.</p>
+                </div>
+              </div>
+              <div class="carousel-slide">
+                <div class="icon-wrap">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/44988851-a4e8-4ac6-8d33-3a3749026abc.svg" alt="" />
+                </div>
+                <div>
+                  <div class="carousel-meta">04 / 04</div>
+                  <h3>TDAH</h3>
+                  <p>Diagnóstico e tratamento do Transtorno do Déficit de Atenção e Hiperatividade em crianças e adultos.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-controls">
+              <div class="carousel-dots" id="carouselDots"></div>
+              <div class="carousel-arrows">
+                <button class="carousel-arrow" id="carouselPrev" aria-label="Anterior">←</button>
+                <button class="carousel-arrow" id="carouselNext" aria-label="Próximo">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="section-pad-wide section-surface" id="consulta">
+        <div class="container" style="padding: 0 var(--layout-pad);">
+          <div class="section-header">
+            <h2 class="section-title">Como Funciona a Consulta</h2>
+            <p class="section-subtitle">Processo transparente e acolhedor para garantir o melhor cuidado possível</p>
+          </div>
+
+          <div class="how-grid">
+            <div class="how-card hover-card">
+              <div class="shared-card shared-card-inner">
+                <div class="shared-icon-box size-52" style="border: 1px solid var(--border-subtle);">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/4b66a911-4446-4111-a6a0-9f6ff5238d86.svg" alt="" style="width: 26px; height: 26px;" />
+                </div>
+                <div>
+                  <h3>Primeira Consulta</h3>
+                  <p>Avaliação completa do histórico clínico, sintomas atuais e definição do plano terapêutico personalizado. Duração de 60 a 90 minutos.</p>
+                </div>
+                <div class="meta-row">
+                  <div class="meta-item">
+                    <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/7978abf3-0f04-44f7-813f-4875058f0f65.svg" alt="" />
+                    <span>60–90 min</span>
+                  </div>
+                  <div class="meta-item">
+                    <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/8df9419f-6431-4073-9f6e-375f90ec0d03.svg" alt="" />
+                    <span>Avaliação</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="how-card hover-card">
+              <div class="shared-card shared-card-inner">
+                <div class="shared-icon-box size-52" style="border: 1px solid var(--border-subtle);">
+                  <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/7450c40b-b006-4517-a8f6-85efc8a80cff.svg" alt="" style="width: 26px; height: 26px;" />
+                </div>
+                <div>
+                  <h3>Atendimento Online</h3>
+                  <p>Consultas por videochamada segura e criptografada, oferecendo comodidade sem comprometer a qualidade do atendimento.</p>
+                </div>
+                <div class="meta-row">
+                  <div class="meta-item">
+                    <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/7978abf3-0f04-44f7-813f-4875058f0f65.svg" alt="" />
+                    <span>Seguro</span>
+                  </div>
+                  <div class="meta-item">
+                    <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/8df9419f-6431-4073-9f6e-375f90ec0d03.svg" alt="" />
+                    <span>Flexível</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Atuações -->
+      <section class="section-pad" id="atuacoes">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Atuações</h2>
+            <p class="section-subtitle">Locais onde trabalho no momento</p>
+          </div>
+
+          <div class="atuacoes-grid">
+            <div class="atuacao-card">
+              <div class="shared-icon-box icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg>
+              </div>
+              <div>
+                <h3>Hospital Psiquiátrico Ulysses Pernambucano</h3>
+                <p>Plantonista e evolucionista (HUP)</p>
+              </div>
+            </div>
+            <div class="atuacao-card">
+              <div class="shared-icon-box icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div>
+                <h3>Faculdade Pernambucana de Saúde (FPS)</h3>
+                <p>Professor</p>
+              </div>
+            </div>
+            <div class="atuacao-card">
+              <div class="shared-icon-box icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M8 10h.01M16 14h.01M8 14h.01"/></svg>
+              </div>
+              <div>
+                <h3>Hospital Memorial Star</h3>
+                <p>Parecerista</p>
+              </div>
+            </div>
+            <div class="atuacao-card">
+              <div class="shared-icon-box icon-box">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18M3 9h4a2 2 0 012 2v2a2 2 0 01-2 2H3M21 9h-4a2 2 0 00-2 2v2a2 2 0 002 2h4M3 15h4a2 2 0 012 2v2a2 2 0 01-2 2H3M21 15h-4a2 2 0 00-2 2v2a2 2 0 002 2h4"/></svg>
+              </div>
+              <div>
+                <h3>Perito Judicial</h3>
+                <p>Esfera trabalhista</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats -->
+      <section class="section-pad-wide section-surface">
+        <div class="container" style="padding: 0 var(--layout-pad);">
+          <div class="section-header">
+            <h2 class="section-title">Você Sabia?</h2>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card hover-card">
+              <div class="shared-card shared-card-inner">
+                <div style="margin-bottom: var(--space-5);">
+                  <div class="stat-number">3</div>
+                  <div class="stat-label">em cada 4</div>
+                </div>
+                <div class="stat-divider"></div>
+                <p>pessoas com depressão não tratada terão persistência dos sintomas por pelo menos três meses.</p>
+              </div>
+            </div>
+            <div class="stat-card hover-card">
+              <div class="shared-card shared-card-inner">
+                <div style="margin-bottom: var(--space-5);">
+                  <div class="stat-number">44%</div>
+                  <div class="stat-label">da população</div>
+                </div>
+                <div class="stat-divider"></div>
+                <p>das grandes capitais do Brasil terá um transtorno psiquiátrico ao longo da vida.</p>
+              </div>
+            </div>
+            <div class="stat-card hover-card">
+              <div class="shared-card shared-card-inner">
+                <div style="margin-bottom: var(--space-5);">
+                  <div class="stat-number">20</div>
+                  <div class="stat-label">em cada 100</div>
+                </div>
+                <div class="stat-divider"></div>
+                <p>pessoas sofre de algum transtorno de ansiedade.</p>
+              </div>
+            </div>
+            <div class="stat-card hover-card">
+              <div class="shared-card shared-card-inner">
+                <div style="margin-bottom: var(--space-5);">
+                  <div class="stat-number">26%</div>
+                  <div class="stat-label">dos pacientes</div>
+                </div>
+                <div class="stat-divider"></div>
+                <p>atendidos no ambulatório de psiquiatria têm TDAH — prevalência seis vezes maior do que na população geral.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- O que dizem os pacientes -->
+      <section class="section-pad" id="depoimentos">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">O que dizem os pacientes</h2>
+            <p class="section-subtitle">Depoimentos de quem confia no atendimento</p>
+          </div>
+
+          <div class="testimonials-carousel-wrapper" id="testimonialsCarousel">
+            <div class="testimonials-carousel-track" id="testimonialsCarouselTrack">
+              <div class="testimonial-card">
+                <div class="shared-card shared-card-inner testimonial-card-inner">
+                  <div class="testimonial-name">Adriana Alves</div>
+                  <p class="testimonial-text">Profissional excepcional. Atendimento humanizado, explicações claras e grande competência. Recomendo!</p>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="shared-card shared-card-inner testimonial-card-inner">
+                  <div class="testimonial-name">Flavio Messina</div>
+                  <p class="testimonial-text">Em primeiro lugar queremos agradecer a dedicação e empenho do Dr. Eduardo Freitas. Com certeza foi essencial para nossa tranquilidade de passar por esse momento delicado com tanto acolhimento.</p>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="shared-card shared-card-inner testimonial-card-inner">
+                  <div class="testimonial-name">Kelly Venâncio</div>
+                  <p class="testimonial-text">O atendimento foi de excelência. Profissional extremamente atencioso e competente. Indico com toda confiança.</p>
+                </div>
+              </div>
+              <div class="testimonial-card">
+                <div class="shared-card shared-card-inner testimonial-card-inner">
+                  <div class="testimonial-name">Maria Santos</div>
+                  <p class="testimonial-text">Encontrei no Dr. Eduardo um profissional que realmente escuta e compreende. O tratamento mudou minha qualidade de vida.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonials-carousel-controls">
+              <div class="testimonials-carousel-dots" id="testimonialsCarouselDots"></div>
+              <div class="testimonials-carousel-arrows">
+                <button class="testimonials-carousel-arrow" id="testimonialsCarouselPrev" aria-label="Depoimento anterior">←</button>
+                <button class="testimonials-carousel-arrow" id="testimonialsCarouselNext" aria-label="Próximo depoimento">→</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonials-cta">
+            <button class="btn-primary">
+              <span>Agendar Consulta</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section-pad" id="contato">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Contato e Localização</h2>
+            <p class="section-subtitle">Agende sua consulta ou entre em contato</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card hover-card">
+              <div class="shared-card shared-card-inner">
+                <h3>Detalhes para contato</h3>
+                <p>Se você tem qualquer dúvida, por favor, entre em contato para maiores esclarecimentos:</p>
+                <div class="contact-items">
+                  <div class="contact-item">
+                    <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/82d36ea2-3e03-45c8-9e6f-6fc9da3eab8e.svg" alt="" />
+                    <span>Riomar Trade Center, Torre 4, sala 116 – Recife/PE</span>
+                  </div>
+                  <div class="contact-item">
+                    <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/ba243819-0bff-41f4-bee6-36a70cb95d81.svg" alt="" />
+                    <span>leduardofreitas@outlook.com</span>
+                  </div>
+                  <div class="contact-item">
+                    <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/5c539743-43b7-4b1c-afb5-3159010c760c.svg" alt="" />
+                    <span>(81) 98267-1004</span>
+                  </div>
+                </div>
+                <button class="btn-primary" style="margin-top: var(--space-2);">
+                  <span>Agendar pelo WhatsApp</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="map-wrap hover-card">
+              <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/8caf2ec2-e07b-42d3-94e5-aae68155889f.png" alt="Mapa — Riomar Trade Center" />
+              <span class="map-badge">Ver mapa maior</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog -->
+      <section class="section-pad-wide section-surface">
+        <div class="container" style="padding: 0 var(--layout-pad);">
+          <div class="blog-header">
+            <div>
+              <h2>Últimos Artigos</h2>
+              <p>Conteúdos sobre saúde mental</p>
+            </div>
+            <a href="blog.html" class="blog-link">
+              Ver todos
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+
+          <div class="blog-grid">
+            <a href="artigo.html" class="blog-card">
+              <div class="blog-card-img-wrap">
+                <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/842a00a2-7a23-4695-8f97-7cd89730744c.jpg" alt="" />
+              </div>
+              <div style="padding: var(--space-6) 0;">
+                <div class="blog-card-meta">15 Fev, 2026 • Ansiedade</div>
+                <h3>Como a Terapia Cognitivo Comportamental ajuda no controle da ansiedade</h3>
+                <div class="blog-card-read">Ler artigo <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+              </div>
+            </a>
+            <a href="artigo.html" class="blog-card">
+              <div class="blog-card-img-wrap">
+                <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/deaff9fc-b422-497b-852a-561683ffcaf8.jpg" alt="" />
+              </div>
+              <div style="padding: var(--space-6) 0;">
+                <div class="blog-card-meta">10 Fev, 2026 • Psiquiatria</div>
+                <h3>Psiquiatria além da medicação: o papel do estilo de vida</h3>
+                <div class="blog-card-read">Ler artigo <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+              </div>
+            </a>
+            <a href="artigo.html" class="blog-card">
+              <div class="blog-card-img-wrap">
+                <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/842a00a2-7a23-4695-8f97-7cd89730744c.jpg" alt="" />
+              </div>
+              <div style="padding: var(--space-6) 0;">
+                <div class="blog-card-meta">05 Fev, 2026 • TDAH</div>
+                <h3>TDAH no adulto: sintomas que passam despercebidos</h3>
+                <div class="blog-card-read">Ler artigo <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img src="assets/logo-horizontal-branco.png" alt="Eduardo Freitas Psiquiatra" />
+            <div class="name">Dr. Eduardo Freitas</div>
+            <div class="role">Psiquiatria</div>
+            <div class="tagline">Psiquiatria além da medicação</div>
+          </div>
+
+          <div class="footer-contact">
+            <h3>Contato</h3>
+            <div class="contact-items">
+              <div class="contact-item small">
+                <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/3cbb965d-b74e-415e-9abb-0bedddded8a3.svg" alt="" />
+                <span>(81) 98267-1004</span>
+              </div>
+              <div class="contact-item small">
+                <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/5007b08d-84e3-4748-aef0-88ec1df061a9.svg" alt="" />
+                <span>leduardofreitas@outlook.com</span>
+              </div>
+              <div class="contact-item small">
+                <img src="https://storage.googleapis.com/storage.magicpath.ai/user/284332809718493184/figma-assets/f5ba7106-090d-4973-9903-514348e4a3b0.svg" alt="" />
+                <span>Riomar Trade Center, Torre 4, sala 116
+Recife, PE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span class="footer-copy">© 2026 Dr. Eduardo Freitas. Todos os direitos reservados.</span>
+          <div class="footer-links">
+            <button class="footer-link">Política de Privacidade</button>
+            <button class="footer-link">Termos de Uso</button>
+            <button class="footer-link">LGPD</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
